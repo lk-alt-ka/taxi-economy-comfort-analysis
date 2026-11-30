@@ -18,3 +18,8 @@
 ## Стек
 
 Excel
+
+## Ссылки 
+
+- [Исходный датасет](FPS_hw_x_df_x_taxi.xlsx)
+- [Excel с анализом](taxi_analysis.xlsx)
