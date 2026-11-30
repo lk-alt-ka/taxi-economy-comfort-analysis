@@ -17,4 +17,4 @@
 
 ## Стек
 
-Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter Notebook
+Excel
